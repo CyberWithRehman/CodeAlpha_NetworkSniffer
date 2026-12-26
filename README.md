@@ -67,8 +67,7 @@ Press `Ctrl+C` to stop capturing.
 
 ## Author
 
-Abdul Rehman — BS IT graduate | Network Security | CCNA & MCSA training
-completed, CEH in progress
+Abdul Rehman — BS IT graduate | Cyber Security | Network Security
 
 - LinkedIn: https://www.linkedin.com/in/abdulrehman122/
 - GitHub: https://github.com/CyberWithRehman
